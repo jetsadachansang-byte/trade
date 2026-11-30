@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T04:20:22+00:00",
+  "updated": "2026-11-30T04:25:23+00:00",
   "last_signal_at": "2026-08-07T21:55:24+00:00",
   "last_briefing_at": "2026-08-04T11:00:35+00:00",
   "last_gold_scan_at": "2026-08-07T21:55:24+00:00",
@@ -11,23 +11,23 @@
       "SP500": 1.6,
       "NASDAQ": 2.31,
       "DOW": 1.18,
-      "OIL": 0.79,
-      "SILVER": 2.81,
-      "BTC": 1.77
+      "OIL": 1.17,
+      "SILVER": 3.32,
+      "BTC": 1.44
     },
     "levels": {
-      "DXY": 104.167,
+      "DXY": 104.164,
       "US10Y": 4.936,
       "VIX": 23.81,
       "SP500": 7297.4902,
       "NASDAQ": 24129.5,
       "DOW": 50774.9414,
-      "OIL": 83.74,
-      "SILVER": 44.38,
-      "BTC": 60373.7812
+      "OIL": 84.05,
+      "SILVER": 44.6,
+      "BTC": 60178.1094
     },
     "risk": "Risk On",
-    "risk_score": 95.9,
+    "risk_score": 94.8,
     "usd_bias": 0,
     "gold_bias": -1,
     "narrative": [
@@ -43,7 +43,7 @@
       "Liquidity จริง (order book / volume จริง) — ฟีดฟรีไม่มีให้"
     ],
     "errors": [],
-    "fetched_at": "2026-11-30T03:20:24+00:00"
+    "fetched_at": "2026-11-30T04:25:21+00:00"
   },
   "last_daily_date": "2026-11-30",
   "last_summary_date": "2026-11-30",
